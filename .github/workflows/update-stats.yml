@@ -1,0 +1,42 @@
+name: Update stats
+on:
+  push:
+    branches: [main]
+    paths-ignore: [README.md]
+permissions:
+  contents: write
+concurrency:
+  group: update-stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Rebuild table
+        run: |
+          {
+            echo "| Topic | .cpp | .py |"
+            echo "|---|---:|---:|"
+            tc=0; tp=0
+            for d in Arrays LinkedLists Trees DP Graphs; do
+              c=$(find "$d" -type f -name '*.cpp' | wc -l)
+              p=$(find "$d" -type f -name '*.py' | wc -l)
+              echo "| $d | $c | $p |"
+              tc=$((tc+c)); tp=$((tp+p))
+            done
+            echo "| **Total** | **$tc** | **$tp** |"
+          } > /tmp/table
+          awk '/<!-- STATS:START -->/{print; while ((getline l < "/tmp/table") > 0) print l; skip=1}
+               /<!-- STATS:END -->/{skip=0}
+               !skip' README.md > /tmp/readme
+          cp /tmp/readme README.md
+      - name: Commit only real changes
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: update stats" -- README.md
+          git pull --rebase
+          git push
