@@ -15,12 +15,12 @@
 <!-- STATS:START -->
 | Topic | .cpp | .py |
 |---|---:|---:|
-| Arrays | 1 | 1 |
+| Arrays | 2 | 2 |
 | LinkedLists | 0 | 0 |
 | Trees | 0 | 0 |
 | DP | 0 | 0 |
 | Graphs | 0 | 0 |
-| **Total** | **1** | **1** |
+| **Total** | **2** | **2** |
 <!-- STATS:END -->
 
 ## 🗂️ Structure
