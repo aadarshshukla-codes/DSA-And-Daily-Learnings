@@ -1,0 +1,10 @@
+# Arrays
+
+| # | Question | C++ | Python |
+|---|---|---|---|
+| 1 | [Smallest Element](01-find-smallest) | [C++](01-find-smallest/solution.cpp) | [Python](01-find-smallest/solution.py) |
+| 2 | [Second Largest Element](02-second-largest) | [C++](02-second-largest/solution.cpp) | [Python](02-second-largest/solution.py) |
+| 3 | [Sum of Array](03-array-sum) | [C++](03-array-sum/solution.cpp) | [Python](03-array-sum/solution.py) |
+| 4 | [Count Even Numbers](04-count-even) | [C++](04-count-even/solution.cpp) | [Python](04-count-even/solution.py) |
+| 5 | [Linear Search](05-linear-search) | [C++](05-linear-search/solution.cpp) | [Python](05-linear-search/solution.py) |
+| 6 | [Check Sorted Array](06-check-sorted) | [C++](06-check-sorted/solution.cpp) | [Python](06-check-sorted/solution.py) |

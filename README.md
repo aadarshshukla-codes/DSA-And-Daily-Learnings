@@ -36,5 +36,5 @@
 
 ## ✍️ Conventions
 
-- One solution per file, e.g. `Arrays/two_sum.cpp`
+- One folder per question, e.g. `Arrays/01-find-smallest/`, with the question, `solution.cpp` and `solution.py`
 - The progress table is updated by GitHub Actions
