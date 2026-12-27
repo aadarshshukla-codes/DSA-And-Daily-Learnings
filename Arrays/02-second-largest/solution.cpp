@@ -1,11 +1,20 @@
 #include <iostream>
 using namespace std;
+
 int main() {
-    int arr[] = {12, 5, 8, 2, 19, 3};
-    int n = 6;
-    int largest = -1;
-    int second = -1;
-    for (int i = 0; i < n; i++) {
+    int arr[] = {-5, -2, -9};
+    int n = 3;
+
+    int largest = arr[0];
+    int second = arr[1];
+
+    if (second > largest) {
+        int temp = largest;
+        largest = second;
+        second = temp;
+    }
+
+    for (int i = 2; i < n; i++) {
         if (arr[i] > largest) {
             second = largest;
             largest = arr[i];
@@ -13,6 +22,8 @@ int main() {
             second = arr[i];
         }
     }
+
     cout << second;
+
     return 0;
 }

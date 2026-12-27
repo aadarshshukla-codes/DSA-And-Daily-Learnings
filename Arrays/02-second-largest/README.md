@@ -2,8 +2,8 @@
 
 **Question:** Find the second largest element without sorting.
 
-**Input:** `[12, 5, 8, 2, 19, 3]`
+**Input:** `[-5, -2, -9]`
 
-**Output:** `12`
+**Output:** `-5`
 
 **Solutions:** [C++](solution.cpp) · [Python](solution.py)
