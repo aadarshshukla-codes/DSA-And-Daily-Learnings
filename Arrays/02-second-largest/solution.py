@@ -1,10 +1,19 @@
-arr = [12, 5, 8, 2, 19, 3]
-largest = -1
-second = -1
-for x in arr:
-    if x > largest:
+arr = [-5, -2, -9]
+n = len(arr)
+
+largest = arr[0]
+second = arr[1]
+
+if second > largest:
+    temp = largest
+    largest = second
+    second = temp
+
+for i in range(2, n):
+    if arr[i] > largest:
         second = largest
-        largest = x
-    elif x > second and x != largest:
-        second = x
+        largest = arr[i]
+    elif arr[i] > second and arr[i] != largest:
+        second = arr[i]
+
 print(second)
