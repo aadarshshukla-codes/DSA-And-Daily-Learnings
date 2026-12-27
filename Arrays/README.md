@@ -8,3 +8,4 @@
 | 4 | [Count Even Numbers](04-count-even) | [C++](04-count-even/solution.cpp) | [Python](04-count-even/solution.py) |
 | 5 | [Linear Search](05-linear-search) | [C++](05-linear-search/solution.cpp) | [Python](05-linear-search/solution.py) |
 | 6 | [Check Sorted Array](06-check-sorted) | [C++](06-check-sorted/solution.cpp) | [Python](06-check-sorted/solution.py) |
+| 7 | [Reverse Array](07-reverse-array) | [C++](07-reverse-array/solution.cpp) | [Python](07-reverse-array/solution.py) |
