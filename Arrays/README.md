@@ -11,3 +11,4 @@
 | 7 | [Reverse Array](07-reverse-array) | [C++](07-reverse-array/solution.cpp) | [Python](07-reverse-array/solution.py) |
 | 8 | [Count Occurrences](08-count-occurrences) | [C++](08-count-occurrences/solution.cpp) | [Python](08-count-occurrences/solution.py) |
 | 9 | [Find Duplicate](09-find-duplicate) | [C++](09-find-duplicate/solution.cpp) | [Python](09-find-duplicate/solution.py) |
+| 10 | [Move Zeroes](10-move-zeroes) | [C++](10-move-zeroes/solution.cpp) | [Python](10-move-zeroes/solution.py) |
