@@ -10,3 +10,4 @@
 | 6 | [Check Sorted Array](06-check-sorted) | [C++](06-check-sorted/solution.cpp) | [Python](06-check-sorted/solution.py) |
 | 7 | [Reverse Array](07-reverse-array) | [C++](07-reverse-array/solution.cpp) | [Python](07-reverse-array/solution.py) |
 | 8 | [Count Occurrences](08-count-occurrences) | [C++](08-count-occurrences/solution.cpp) | [Python](08-count-occurrences/solution.py) |
+| 9 | [Find Duplicate](09-find-duplicate) | [C++](09-find-duplicate/solution.cpp) | [Python](09-find-duplicate/solution.py) |
