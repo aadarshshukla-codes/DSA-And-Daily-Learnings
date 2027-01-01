@@ -15,3 +15,4 @@
 | 11 | [Max-Min Difference](11-max-min-difference) | [C++](11-max-min-difference/solution.cpp) | [Python](11-max-min-difference/solution.py) |
 | 12 | [Left Rotate by One](12-left-rotate) | [C++](12-left-rotate/solution.cpp) | [Python](12-left-rotate/solution.py) |
 | 13 | [Two Sum](13-two-sum) | [C++](13-two-sum/solution.cpp) | [Python](13-two-sum/solution.py) |
+| 14 | [Missing Number](14-missing-number) | [C++](14-missing-number/solution.cpp) | [Python](14-missing-number/solution.py) |
