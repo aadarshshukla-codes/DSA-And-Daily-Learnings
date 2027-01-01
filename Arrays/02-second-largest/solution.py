@@ -1,19 +1,12 @@
-arr = [-5, -2, -9]
-n = len(arr)
+arr = [5, 5, 3]
+first = float('-inf')
+second = float('-inf')
 
-largest = arr[0]
-second = arr[1]
-
-if second > largest:
-    temp = largest
-    largest = second
-    second = temp
-
-for i in range(2, n):
-    if arr[i] > largest:
-        second = largest
-        largest = arr[i]
-    elif arr[i] > second and arr[i] != largest:
-        second = arr[i]
+for x in arr:
+    if x > first:
+        second = first
+        first = x
+    elif x > second and x != first:
+        second = x
 
 print(second)
