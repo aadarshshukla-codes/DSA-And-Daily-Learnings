@@ -1,29 +1,20 @@
 #include <iostream>
+#include <climits>
 using namespace std;
 
 int main() {
-    int arr[] = {-5, -2, -9};
+    int arr[] = {5, 5, 3};
     int n = 3;
+    int first = INT_MIN, second = INT_MIN;
 
-    int largest = arr[0];
-    int second = arr[1];
-
-    if (second > largest) {
-        int temp = largest;
-        largest = second;
-        second = temp;
-    }
-
-    for (int i = 2; i < n; i++) {
-        if (arr[i] > largest) {
-            second = largest;
-            largest = arr[i];
-        } else if (arr[i] > second && arr[i] != largest) {
+    for (int i = 0; i < n; i++) {
+        if (arr[i] > first) {
+            second = first;
+            first = arr[i];
+        } else if (arr[i] > second && arr[i] != first) {
             second = arr[i];
         }
     }
-
     cout << second;
-
     return 0;
 }
