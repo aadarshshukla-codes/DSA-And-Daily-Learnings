@@ -13,3 +13,4 @@
 | 9 | [Find Duplicate](09-find-duplicate) | [C++](09-find-duplicate/solution.cpp) | [Python](09-find-duplicate/solution.py) |
 | 10 | [Move Zeroes](10-move-zeroes) | [C++](10-move-zeroes/solution.cpp) | [Python](10-move-zeroes/solution.py) |
 | 11 | [Max-Min Difference](11-max-min-difference) | [C++](11-max-min-difference/solution.cpp) | [Python](11-max-min-difference/solution.py) |
+| 12 | [Left Rotate by One](12-left-rotate) | [C++](12-left-rotate/solution.cpp) | [Python](12-left-rotate/solution.py) |
